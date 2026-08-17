@@ -1,0 +1,12 @@
+# OANDA instrument names (forex + metals)
+symbols:
+  - EUR_USD
+  - GBP_USD
+  - USD_JPY
+  - XAU_USD
+  - XAG_USD
+
+# Which rules (ported Pine scripts) to run against every symbol above.
+# Rule ids must match a class registered in trading_system/rules/.
+rules:
+  - ema_crossover
